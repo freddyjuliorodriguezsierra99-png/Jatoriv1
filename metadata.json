@@ -1,0 +1,7 @@
+{
+  "name": "LinguoSync AI App",
+  "description": "Aplicación de traducción avanzada con motor híbrido SQL-AI, dictado por voz y text-to-speech realista.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
